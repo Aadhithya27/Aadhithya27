@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Aadhithya C S G</h1>
 
 <h3 align="center">
-Final Year B.Tech IT Student | Full Stack Developer | Data Analyst |
+Final Year B.Tech IT Student | Developer | Data Analyst |
 SAP ABAP Enthusiast | Building Innovative Digital Experiences
 </h3>
 
